@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Ro Riberi, Comunicación y Coaching. Talleres, Diplomatura en Coaching Sistémico y capacitaciones en comunicación y liderazgo, en Santa Fe y online.">
+<meta property="og:title" content="Ro Riberi · Comunicación y Coaching">
+<meta property="og:description" content="Comunicarte mejor cambia tus vínculos. Y se aprende.">
+<meta property="og:image" content="img/compartir.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FFF6EA">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}[hidden]{display:none!important}</style>
+<title>Ro Riberi · Comunicación y Coaching</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;900&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75,800&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+/* Landing de una columna para el celu que se abre en dos columnas en compu. Crema de base, tinta para texto, rosa protagonista y el resto de la paleta en orden de jerarquía. Un solo tema claro a propósito: es la identidad de la marca. */
+:root{
+  --crema:#FFF6EA;--tinta:#24103D;--rosa:#F72586;--turq:#00D5DA;--amar:#FFF942;--nar:#FF781C;--lima:#A0F000;--violeta:#783CFE;
+  --rosa-s:#FFE0EE;--turq-s:#D6F7F7;--amar-s:#FFFBC7;--nar-s:#FFE6D3;--lima-s:#EDF9CF;--vio-s:#ECE4FF;--blanco:#FFFFFF;
+  --display:"Bricolage Grotesque",Impact,"Arial Narrow",sans-serif;
+  --acento:"Instrument Serif",Georgia,serif;
+  --texto:Archivo,system-ui,-apple-system,sans-serif;
+  --wrap:1120px;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+main,footer,section{overflow-x:clip}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--crema);color:var(--tinta);font-family:var(--texto);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--crema)}
+a{color:inherit}
+p{margin:0}
+img{max-width:100%}
+.w{max-width:var(--wrap);margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+section{scroll-margin-top:72px;position:relative}
+
+/* tipografía */
+.d,h1,h2,h3{font-family:var(--display);font-weight:800;font-stretch:75%;font-variation-settings:"wdth" 75;text-transform:uppercase;line-height:.92;margin:0;letter-spacing:-.005em;text-wrap:balance}
+h1{font-size:clamp(3.1rem,15vw,6.4rem)}
+h2{font-size:clamp(2.3rem,9.5vw,4rem)}
+h3{font-size:clamp(1.7rem,6.4vw,2.2rem)}
+h1 em,h2 em,h3 em,.d em{font-family:var(--acento);font-style:italic;font-weight:400;text-transform:none;font-stretch:normal;font-variation-settings:normal;letter-spacing:0}
+h1 em,h2 em{color:var(--rosa)}
+.kick{font-family:var(--texto);font-weight:900;text-transform:uppercase;letter-spacing:.12em;font-size:.74rem}
+.lead{font-size:1.1rem;max-width:36ch}
+.muted{opacity:.78}
+.small{font-size:.9rem}
+
+/* botones */
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;border-radius:999px;padding:.95em 1.4em;font-weight:900;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;text-align:center;border:2px solid var(--tinta);transition:transform .15s ease,box-shadow .15s ease;min-height:48px}
+.btn:hover{transform:translateY(-2px);box-shadow:0 4px 0 var(--tinta)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--violeta);outline-offset:3px}
+.btn.t{background:var(--turq);color:var(--tinta)}
+.btn.r{background:var(--rosa);color:var(--tinta)}
+.btn.y{background:var(--amar);color:var(--tinta)}
+.btn.o{background:var(--blanco);color:var(--tinta)}
+.btn.c{background:var(--crema);color:var(--tinta)}
+.btn svg{width:1.1em;height:1.1em;flex:none}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}.btn:hover{transform:none}}
+.star{display:inline-block;width:1em;height:1em;flex:none}
+
+/* stickers */
+.stk{position:absolute;height:auto;pointer-events:none;filter:drop-shadow(0 4px 6px #24103D22);z-index:2}
+
+/* nav */
+header.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--crema);border-bottom:2px solid var(--tinta)}
+.nav .w{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.brand{display:flex;align-items:center;text-decoration:none}
+.brand .iso{width:34px;height:40px;color:var(--rosa)}
+.links{display:none;gap:22px;font-weight:900;text-transform:uppercase;letter-spacing:.08em;font-size:.72rem}
+.links a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+.links a:hover{border-color:var(--rosa)}
+.nav .btn{padding:.65em 1.1em;min-height:42px;font-size:.72rem}
+@media (min-width:900px){.links{display:flex}}
+
+/* hero */
+.hero .w{display:grid;gap:40px;padding-block:34px 52px}
+.hero-txt{display:flex;flex-direction:column;gap:20px;min-width:0}
+.hero h1 .hl{display:inline;line-height:1.08;background:var(--amar);padding:.02em .14em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.ph{position:relative;justify-self:center;width:min(80%,360px)}
+.soft{aspect-ratio:4/5;border-radius:24px;overflow:hidden;border:10px solid var(--blanco);box-shadow:0 0 0 3px var(--rosa-s),0 18px 36px #F7258633;max-width:100%;background:var(--blanco)}
+.soft img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block}
+.ph .s-ora{width:44%;left:-22%;top:-6%;transform:rotate(-8deg)}
+.ph .s-mic{width:30%;right:-14%;bottom:-6%;transform:rotate(10deg)}
+.ph .s1{position:absolute;width:40px;height:40px;color:var(--turq);top:-4%;right:-2%}
+.ph .s2{position:absolute;width:22px;height:22px;color:var(--nar);bottom:18%;left:-10%}
+@media (min-width:900px){
+  .hero .w{grid-template-columns:1.15fr .85fr;align-items:center;padding-block:64px 80px}
+  .ph{width:100%;max-width:380px}
+}
+
+/* cinta */
+.tape{background:var(--tinta);color:var(--amar);overflow:hidden}
+.tape .row{display:flex;width:max-content;animation:tape 40s linear infinite}
+.tape ul{display:flex;align-items:center;gap:22px;list-style:none;margin:0;padding:12px 11px;font-family:var(--display);font-weight:800;font-stretch:75%;font-variation-settings:"wdth" 75;text-transform:uppercase;font-size:1.35rem;line-height:1;white-space:nowrap}
+.tape li{display:flex;align-items:center;gap:22px}
+.tape li:nth-child(3n+1) .star{color:var(--rosa)}
+.tape li:nth-child(3n+2) .star{color:var(--turq)}
+.tape li:nth-child(3n) .star{color:var(--nar)}
+.tape .star{width:.8em;height:.8em}
+@keyframes tape{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.tape .row{animation:none}}
+
+/* bloques */
+.blk .w{display:flex;flex-direction:column;gap:28px;padding-block:68px}
+.head{display:flex;flex-direction:column;gap:14px;max-width:760px;position:relative}
+.head.c{align-items:center;text-align:center;margin-inline:auto}
+
+/* dolores */
+.pains{display:grid;gap:12px;grid-template-columns:1fr;list-style:none;margin:0;padding:0}
+.pains li{border:2px solid var(--tinta);border-radius:20px;padding:20px 22px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;font-size:1.04rem;min-width:0;min-height:120px}
+.pains li:nth-child(6n+1){background:var(--rosa-s)}.pains li:nth-child(6n+1) .star{color:var(--rosa)}
+.pains li:nth-child(6n+2){background:var(--turq-s)}.pains li:nth-child(6n+2) .star{color:#00A6AA}
+.pains li:nth-child(6n+3){background:var(--amar-s)}.pains li:nth-child(6n+3) .star{color:var(--nar)}
+.pains li:nth-child(6n+4){background:var(--nar-s)}.pains li:nth-child(6n+4) .star{color:var(--nar)}
+.pains li:nth-child(6n+5){background:var(--lima-s)}.pains li:nth-child(6n+5) .star{color:var(--rosa)}
+.pains li:nth-child(6n+6){background:var(--blanco)}.pains li:nth-child(6n+6) .star{color:var(--violeta)}
+.pains .star{width:20px;height:20px}
+.pains span{max-width:30ch}
+@media (min-width:640px){.pains{grid-template-columns:1fr 1fr}}
+@media (min-width:980px){.pains{grid-template-columns:repeat(3,1fr)}}
+.answer{background:var(--tinta);color:var(--crema);border-radius:24px;padding:36px 24px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;position:relative}
+.answer .d{font-size:clamp(1.8rem,7vw,2.7rem);max-width:22ch}
+.answer .d em{color:var(--turq)}
+.answer p.muted{max-width:52ch}
+.answer .d2{font-family:var(--display);font-weight:800;font-stretch:75%;font-variation-settings:"wdth" 75;text-transform:uppercase;font-size:clamp(1.3rem,5vw,1.8rem);line-height:1;color:var(--amar)}
+.answer .s-hb{width:min(46%,210px);right:-10px;top:-46px;transform:rotate(6deg)}
+
+/* diplomatura */
+.dip{background:var(--rosa);border-block:2px solid var(--tinta)}
+.dip .w{display:flex;flex-direction:column;gap:28px;padding-block:68px}
+.dip .head{align-items:center;text-align:center;margin-inline:auto;position:static}
+.dip .w{position:relative}
+.dip h2 em{color:var(--crema)}
+.dip .tag{background:var(--amar)}
+.dip .s-meg{position:static;display:block;width:120px;margin:0 auto -8px;transform:rotate(8deg)}
+@media (min-width:760px){.dip .s-meg{position:absolute;width:150px;right:max(24px,env(safe-area-inset-right,0px));top:28px;margin:0}}
+.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;list-style:none;margin:0;padding:0}
+.facts li{background:var(--crema);border-radius:999px;padding:.4em .95em;font-size:.86rem;font-weight:900;border:2px solid var(--tinta)}
+.paths{display:grid;gap:14px;grid-template-columns:1fr}
+.path{border:2px solid var(--tinta);border-radius:24px;padding:28px 24px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;min-width:0}
+.path p{max-width:42ch}
+.path.pers{background:var(--amar-s)}
+.path.ejec{background:var(--turq-s)}
+.path h3 em{color:var(--rosa)}
+.path .who{font-family:var(--acento);font-style:italic;font-size:1.35rem;line-height:1.1}
+.path .btn{margin-top:auto}
+@media (min-width:760px){.paths{grid-template-columns:1fr 1fr}}
+
+/* talleres y empresas */
+.svc{display:grid;gap:14px;grid-template-columns:1fr}
+.card{border:2px solid var(--tinta);border-radius:24px;padding:28px 24px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;min-width:0}
+.card p{max-width:40ch}
+.card .btn{margin-top:auto}
+.tag{border-radius:999px;padding:.35em .85em;font-weight:900;text-transform:uppercase;letter-spacing:.08em;font-size:.68rem;background:var(--crema);border:2px solid var(--tinta)}
+.card h3 em{color:var(--rosa)}
+.card.pres{background:var(--turq-s)}.card.pres .tag{background:var(--turq)}
+.card.virt{background:var(--lima-s)}.card.virt .tag{background:var(--lima)}
+.card.emp{background:var(--nar-s)}.card.emp .tag{background:var(--nar)}
+@media (min-width:860px){.svc{grid-template-columns:repeat(3,1fr)}}
+
+/* cómo trabajo */
+.how{display:grid;gap:14px;grid-template-columns:1fr}
+.how div{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;padding:24px 20px;border-radius:24px;border:2px solid var(--tinta);min-width:0;background:var(--blanco)}
+.how div:nth-child(1){border-top:10px solid var(--rosa)}
+.how div:nth-child(2){border-top:10px solid var(--turq)}
+.how div:nth-child(3){border-top:10px solid var(--amar)}
+.how b{font-family:var(--display);font-weight:800;font-stretch:75%;font-variation-settings:"wdth" 75;text-transform:uppercase;font-size:1.8rem;line-height:1}
+.how p{max-width:34ch}
+.how-wrap{position:relative}
+.how-wrap .s-ser{width:min(34%,170px);right:-6px;top:-110px;transform:rotate(8deg)}
+@media (min-width:760px){.how{grid-template-columns:repeat(3,1fr)}.how-wrap .s-ser{top:-150px}}
+
+/* sobre mí */
+.about{background:var(--turq-s);border-block:2px solid var(--tinta)}
+.about .w{display:grid;gap:44px;padding-block:68px}
+.tp{justify-self:center;position:relative;width:min(76%,320px)}
+.tp .fr{aspect-ratio:4/5;border:8px solid var(--blanco);box-shadow:0 12px 26px #24103D2e;border-radius:6px;overflow:hidden;background:var(--blanco)}
+.tp img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.tp .t{position:absolute;bottom:-14px;left:-26px;right:-26px;background:var(--tinta);color:var(--amar);font-family:var(--display);font-weight:800;font-stretch:75%;font-variation-settings:"wdth" 75;text-transform:uppercase;font-size:1.05rem;padding:8px 0;text-align:center;transform:rotate(-5deg);white-space:nowrap;overflow:hidden}
+.tp .t .star{width:.75em;height:.75em;color:var(--rosa);margin-inline:.35em;vertical-align:-.05em}
+.tp .s-ins{width:30%;right:-20%;top:-14%;transform:rotate(9deg)}
+.about-txt{display:flex;flex-direction:column;gap:18px;min-width:0}
+.about-txt p{max-width:60ch}
+.creds{display:grid;gap:10px;list-style:none;margin:0;padding:0}
+.creds li{display:flex;gap:12px;align-items:flex-start;font-weight:900;font-size:.96rem;background:var(--blanco);border:2px solid var(--tinta);border-radius:16px;padding:12px 16px}
+.creds li:nth-child(1) .star{color:var(--rosa)}
+.creds li:nth-child(2) .star{color:var(--nar)}
+.creds li:nth-child(3) .star{color:var(--violeta)}
+.creds .star{margin-top:.2em;width:16px;height:16px}
+@media (min-width:900px){.about .w{grid-template-columns:.8fr 1.2fr;align-items:center}}
+
+/* valores */
+.vals{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;list-style:none;margin:0;padding:0}
+.vals li{border:2px solid var(--tinta);border-radius:999px;padding:.55em 1.1em;display:flex;align-items:baseline;gap:.55em;min-width:0;max-width:100%}
+.vals b{font-family:var(--display);font-weight:800;font-stretch:75%;font-variation-settings:"wdth" 75;text-transform:uppercase;font-size:1.25rem;line-height:1}
+.vals span{font-size:.86rem}
+.vals li:nth-child(1){background:var(--rosa)}
+.vals li:nth-child(2){background:var(--turq-s)}
+.vals li:nth-child(3){background:var(--amar)}
+.vals li:nth-child(4){background:var(--rosa-s)}
+.vals li:nth-child(5){background:var(--turq)}
+.vals li:nth-child(6){background:var(--nar-s)}
+.vals li:nth-child(7){background:var(--lima-s)}
+.vals li:nth-child(8){background:var(--vio-s)}
+.head .s-len{position:static;width:170px;transform:rotate(-7deg);margin-bottom:4px}
+@media (min-width:760px){.head .s-len{position:absolute;right:-180px;top:-20px}}
+
+/* portfolio */
+.port{background:var(--amar);border-block:2px solid var(--tinta)}
+.port .w{display:grid;gap:30px;padding-block:64px;align-items:center}
+.port-txt{display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px;min-width:0}
+.port-txt p{max-width:46ch}
+.port .tag{background:var(--blanco)}
+.port-img{justify-self:center;width:min(60%,240px);height:auto;transform:rotate(-4deg);filter:drop-shadow(0 6px 8px #24103D2a)}
+.port .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;list-style:none;margin:0;padding:0}
+.port .chips li{border:2px solid var(--tinta);border-radius:999px;padding:.35em .9em;font-weight:900;font-size:.8rem;background:var(--crema)}
+@media (min-width:860px){.port .w{grid-template-columns:auto 1fr}.port-txt{align-items:flex-start;text-align:left}.port .chips{justify-content:flex-start}}
+
+/* lo que viene */
+.next{display:grid;gap:14px;grid-template-columns:1fr}
+.nx{border:2px dashed var(--tinta);border-radius:24px;padding:26px 22px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;min-width:0;background:var(--blanco)}
+.nx p{max-width:36ch}
+.nx:nth-child(1) .tag{background:var(--lima)}
+.nx:nth-child(2) .tag{background:var(--turq)}
+.nx:nth-child(3) .tag{background:var(--violeta);color:var(--crema)}
+.nx h3{font-size:1.9rem}
+.nx a{margin-top:auto;font-weight:900;text-transform:uppercase;letter-spacing:.08em;font-size:.76rem;text-decoration:none;border-bottom:2px solid var(--rosa);padding:6px 0}
+.head .s-glo{position:static;width:96px;transform:rotate(8deg);margin-bottom:4px}
+@media (min-width:760px){.head .s-glo{position:absolute;width:120px;right:-150px;top:-30px}}
+@media (min-width:760px){.next{grid-template-columns:repeat(3,1fr)}}
+
+/* rompecabezas */
+.game{background:var(--vio-s);border-top:2px solid var(--tinta)}
+.game .w{display:flex;flex-direction:column;align-items:center;gap:22px;padding-block:64px;text-align:center}
+.game .tag{background:var(--amar)}
+.game p.lead{max-width:44ch;margin-inline:auto}
+.board-wrap{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:18px;width:100%}
+.board{width:min(100%,360px);aspect-ratio:1/1;display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:4px;background:var(--tinta);border-radius:18px;touch-action:manipulation}
+.tile{appearance:none;border:0;padding:0;margin:0;cursor:pointer;background-color:var(--rosa);background-image:var(--pz);background-size:300% 300%;border-radius:10px;transition:transform .15s ease,box-shadow .15s ease;outline-offset:-3px}
+.tile[aria-pressed="true"]{box-shadow:inset 0 0 0 4px var(--amar),inset 0 0 0 7px var(--tinta);transform:scale(.94)}
+.tile:focus-visible{outline:3px solid var(--amar)}
+.solved .tile{cursor:default}
+.solved .board{gap:0;padding:0;background:transparent;border:2px solid var(--tinta);overflow:hidden}
+.solved .tile{border-radius:0}
+@media (prefers-reduced-motion:reduce){.tile{transition:none}}
+.side{display:flex;flex-direction:column;align-items:center;gap:10px}
+.side .ref{width:96px;height:96px;border-radius:12px;border:2px solid var(--tinta);background-image:var(--pz);background-size:cover}
+.side small{font-size:.74rem;font-weight:900;text-transform:uppercase;letter-spacing:.08em}
+.moves{font-variant-numeric:tabular-nums;font-weight:900}
+.prize{background:var(--blanco);border:2px solid var(--tinta);border-radius:24px;padding:26px 22px;display:flex;flex-direction:column;align-items:center;gap:12px;max-width:440px;width:100%;box-shadow:6px 6px 0 var(--rosa)}
+.prize .code{font-family:var(--display);font-weight:800;font-stretch:75%;font-variation-settings:"wdth" 75;text-transform:uppercase;font-size:clamp(2rem,10vw,2.8rem);line-height:1;background:var(--amar);padding:.12em .3em;border-radius:8px;letter-spacing:.02em;user-select:all}
+.prize h3 em{color:var(--rosa)}
+.prize[hidden]{display:none}
+
+/* contacto */
+.cta{background:var(--turq);border-top:2px solid var(--tinta)}
+.cta .w{display:flex;flex-direction:column;align-items:center;text-align:center;gap:20px;padding-block:72px 56px;position:relative}
+.cta .s-cha{position:static;width:min(66%,280px);padding:6px;transform:rotate(-4deg);filter:drop-shadow(0 6px 10px #24103D33)}
+.cta h2{font-size:clamp(2.4rem,10vw,4rem)}
+.cta h2 em{color:var(--tinta)}
+.cta .lead{max-width:40ch}
+.wa{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;font-weight:900}
+.wa .num{background:var(--crema);border:2px solid var(--tinta);border-radius:12px;padding:.5em .8em;font-variant-numeric:tabular-nums;user-select:all}
+.copy{font:inherit;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;background:transparent;border:2px solid var(--tinta);border-radius:999px;padding:.55em 1em;cursor:pointer;color:var(--tinta);min-height:40px}
+.social{display:flex;flex-direction:column;align-items:center;gap:10px;padding-top:12px}
+.social p{font-size:.74rem;font-weight:900;text-transform:uppercase;letter-spacing:.1em}
+.social ul{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;list-style:none;margin:0;padding:0}
+.social a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--crema);border:2px solid var(--tinta);color:var(--tinta);transition:background .15s}
+.social a:hover{background:var(--rosa-s)}
+.social svg{width:20px;height:20px}
+
+/* pie */
+footer{background:var(--tinta);color:var(--crema)}
+footer .w{display:grid;gap:26px;padding-block:44px 40px}
+footer .logo{width:150px;height:auto;color:var(--crema)}
+footer .tl{font-family:var(--acento);font-style:italic;font-size:1.6rem;line-height:1.1}
+footer .tl b{font-family:var(--display);font-style:normal;font-weight:800;font-stretch:75%;font-variation-settings:"wdth" 75;text-transform:uppercase;font-size:1.05em;color:var(--turq)}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 20px;font-weight:900;text-transform:uppercase;letter-spacing:.08em;font-size:.72rem}
+footer nav a{text-decoration:none}
+footer small{font-size:.78rem;opacity:.7}
+@media (min-width:760px){footer .w{grid-template-columns:auto 1fr;align-items:end;column-gap:48px}footer small{grid-column:1/-1}}
+</style>
+
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="st" viewBox="0 0 52 52"><path fill="currentColor" d="M26,0 Q29.38,22.62 52,26 Q29.38,29.38 26,52 Q22.62,29.38 0,26 Q22.62,22.62 26,0Z"/></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/></g><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></symbol>
+  <symbol id="tt" viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 2h-3.3v13.2a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9a6.3 6.3 0 1 0 5.3 6.2V8.6a7.9 7.9 0 0 0 4.4 1.3V6.6a4.5 4.5 0 0 1-4.4-4.6Z"/></symbol>
+  <symbol id="li" viewBox="0 0 24 24"><path fill="currentColor" d="M4 9h3.6v11H4V9Zm1.8-5.5a2.1 2.1 0 1 1 0 4.2 2.1 2.1 0 0 1 0-4.2ZM9.8 9h3.4v1.5h.1c.5-.9 1.7-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v5.8h-3.6v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V20H9.8V9Z"/></symbol>
+  <symbol id="yt" viewBox="0 0 24 24"><path fill="currentColor" d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.4-1.2.4-3.8.4-3.8s0-2.6-.4-3.8ZM10 15V9l5.2 3L10 15Z"/></symbol>
+</svg>
+
+<header class="nav">
+  <div class="w">
+    <a class="brand" href="#inicio" aria-label="Ro Riberi, inicio"><svg class="iso" xmlns="http://www.w3.org/2000/svg" viewBox="21.02 -3.38 172.36 199.26"><path fill="none" stroke="currentColor" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" d="M85.1,133.8 L36.0,182.0 L48.4,137.0 L47.1,135.3 L46.0,133.5 L44.8,131.7 L43.8,129.9 L42.7,128.0 L41.8,126.1 L40.9,124.2 L40.1,122.3 L39.3,120.4 L38.6,118.4 L37.9,116.4 L37.3,114.4 L36.8,112.4 L36.4,110.4 L36.0,108.3 L35.6,106.3 L35.3,104.3 L35.1,102.2 L35.0,100.2 L34.9,98.1 L34.9,96.1 L34.9,94.0 L35.0,92.0 L35.2,89.9 L35.4,87.9 L35.7,85.9 L36.0,83.9 L36.4,81.9 L36.9,80.0 L37.4,78.0 L38.0,76.1 L38.6,74.2 L39.3,72.3 L40.1,70.5 L40.9,68.7 L41.7,66.9 L42.6,65.1 L43.6,63.4 L44.6,61.7 L45.7,60.0 L46.8,58.4 L47.9,56.8 L49.1,55.2 L50.4,53.7 L51.7,52.3 L53.0,50.8 L54.4,49.4 L55.8,48.1 L57.2,46.8 L58.7,45.6 L60.2,44.4 L61.8,43.2 L63.4,42.1 L65.0,41.1 L66.6,40.1 L68.3,39.2 L69.9,38.3 L71.7,37.4 L73.4,36.7 L75.1,35.9 L76.9,35.3 L78.7,34.6 L80.5,34.1 L82.3,33.6 L84.1,33.1 L85.9,32.7 L87.8,32.4 L89.6,32.1 L91.5,31.9 L93.3,31.8 L95.2,31.7 L97.0,31.6 L98.9,31.6 L100.7,31.7 L102.5,31.8 L104.3,32.0 L106.2,32.2 L108.0,32.5 L109.7,32.8 L111.5,33.2 L113.3,33.7 L115.0,34.1 L116.7,34.7 L118.4,35.3 L120.1,35.9 L121.8,36.6 L123.4,37.4 L125.0,38.2 L126.5,39.0 L128.1,39.9 L129.6,40.8 L131.1,41.8 L132.5,42.8 L133.9,43.9 L135.3,45.0 L136.6,46.1 L137.9,47.3 L139.2,48.5 L140.4,49.8 L141.6,51.0 L142.7,52.3 L143.8,53.7 L144.8,55.1 L145.8,56.5 L146.8,57.9 L147.7,59.3 L148.6,60.8 L149.4,62.3 L150.1,63.8 L150.9,65.4 L151.5,66.9 L152.1,68.5 L152.7,70.1 L153.2,71.7 L153.7,73.3 L154.1,74.9 L154.5,76.5 L154.8,78.2 L155.1,79.8 L155.3,81.4 L155.5,83.1 L155.6,84.7 L155.7,86.4 L155.7,88.0 L155.6,89.7 L155.6,91.3 L155.4,92.9 L155.2,94.5 L155.0,96.1 L154.7,97.7 L154.4,99.3 L154.0,100.9 L153.6,102.4 L153.1,104.0 L152.6,105.5 L152.1,107.0 L151.5,108.4 L150.8,109.9 L150.1,111.3 L149.4,112.7 L148.6,114.1 L147.8,115.4 L147.0,116.7 L146.1,118.0 L145.2,119.3 L144.2,120.5 L143.2,121.7 L142.2,122.9 L141.1,124.0 L140.1,125.1 L138.9,126.1 L137.8,127.1 L136.6,128.1 L135.4,129.1 L134.2,130.0 L132.9,130.8 L131.7,131.6 L130.4,132.4 L129.1,133.1 L127.7,133.8 L126.4,134.5 L125.0,135.1 L123.7,135.7 L122.3,136.2 L120.9,136.6 L119.4,137.1 L118.0,137.5 L116.6,137.8 L115.2,138.1 L113.7,138.4 L112.3,138.6 L110.8,138.7 L109.4,138.8 L108.0,138.9 L106.5,138.9 L105.1,138.9 L103.7,138.9 L102.2,138.8 L100.8,138.6 L99.4,138.4 L98.0,138.2 L96.6,137.9 L95.2,137.6 L93.9,137.3 L92.5,136.9 L91.2,136.4 L89.9,136.0 L88.6,135.5 L87.3,134.9 L86.1,134.3 L84.9,133.7 L83.7,133.0 L82.5,132.3 L81.3,131.6 L80.2,130.9 L79.1,130.1 L78.0,129.2 L77.0,128.4 L76.0,127.5 L75.0,126.6 L74.0,125.7 L73.1,124.7 L72.2,123.7 L71.3,122.7 L70.5,121.7 L69.7,120.6 L69.0,119.5 L68.3,118.4 L67.6,117.3 L66.9,116.2 L66.3,115.0 L65.8,113.9 L65.2,112.7 L64.7,111.5 L64.3,110.3 L63.9,109.1 L63.5,107.9 L63.1,106.7 L62.8,105.4 L62.6,104.2 L62.3,103.0 L62.1,101.7 L62.0,100.5 L61.9,99.2 L61.8,98.0 L61.8,96.8 L61.8,95.5 L61.8,94.3 L61.9,93.1 L62.0,91.9 L62.2,90.7 L62.4,89.5 L62.6,88.3 L62.8,87.1 L63.1,85.9 L63.5,84.8 L63.8,83.6 L64.2,82.5 L64.7,81.4 L65.1,80.3 L65.6,79.2 L66.2,78.2 L66.7,77.2 L67.3,76.1 L67.9,75.2 L68.6,74.2 L69.2,73.2 L69.9,72.3 L70.6,71.4 L71.4,70.6 L72.2,69.7 L72.9,68.9 L73.8,68.1 L74.6,67.4 L75.5,66.6 L76.3,65.9 L77.2,65.3 L78.1,64.6 L79.1,64.0 L80.0,63.4 L80.9,62.9 L81.9,62.4 L82.9,61.9 L83.9,61.4 L84.9,61.0 L85.9,60.6 L86.9,60.2 L87.9,59.9 L89.0,59.6 L90.0,59.4 L91.0,59.1 L92.1,59.0 L93.1,58.8 L94.2,58.7 L95.2,58.6 L96.2,58.5 L97.3,58.5 L98.3,58.5 L99.3,58.5 L100.4,58.6 L101.4,58.7 L102.4,58.8 L103.4,59.0 L104.4,59.1 L105.4,59.4 L106.3,59.6 L107.3,59.9 L108.3,60.2 L109.2,60.5 L110.1,60.9 L111.0,61.3 L111.9,61.7 L112.8,62.1 L113.6,62.6 L114.5,63.1 L115.3,63.6 L116.1,64.1 L116.9,64.7 L117.6,65.2 L118.3,65.8"/><path fill="currentColor" d="M160,4 Q163.38,26.62 186,30 Q163.38,33.38 160,56 Q156.62,33.38 134,30 Q156.62,26.62 160,4Z"/></svg></a>
+    <nav class="links" aria-label="Secciones">
+      <a href="#diplomatura">Diplomatura</a><a href="#talleres">Talleres</a><a href="#empresas">Empresas</a><a href="#sobre-mi">Sobre mí</a><a href="#portfolio">Portfolio</a>
+    </nav>
+    <a class="btn t" href="https://wa.me/5493425847048?text=%C2%A1Hola%20Ro%21%20Vengo%20de%20tu%20p%C3%A1gina%20y%20quer%C3%ADa%20hacerte%20una%20consulta." target="_blank" rel="noopener">¿Charlamos?</a>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <div class="w">
+      <div class="hero-txt">
+        <p class="kick">Comunicación y liderazgo · Santa Fe y online</p>
+        <h1>Comunicarte mejor cambia tus <em>vínculos</em><br><span class="hl">Y se aprende.</span></h1>
+        <p class="lead">Nadie nos enseñó a comunicarnos con los demás, y hoy es lo que más nos piden el trabajo y los vínculos. Soy Ro Riberi y te ayudo a comunicar y liderar mejor, con herramientas simples y concretas.</p>
+        <div class="btns">
+          <a class="btn r" href="#diplomatura">Quiero aprender</a>
+          <a class="btn o" href="https://wa.me/5493425847048?text=%C2%A1Hola%20Ro%21%20Vengo%20de%20tu%20p%C3%A1gina%20y%20quer%C3%ADa%20hacerte%20una%20consulta." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Escribime</a>
+        </div>
+      </div>
+      <figure class="ph" style="margin:0">
+        <div class="soft"><img src="img/ro-riberi-foto-1.jpg" alt="Ro Riberi sonriendo" width="760" height="1013"></div>
+        <img class="stk s-mic" src="img/sticker-mic.webp" alt="" aria-hidden="true">
+        <svg class="s1" aria-hidden="true"><use href="#st"/></svg>
+        <svg class="s2" aria-hidden="true"><use href="#st"/></svg>
+      </figure>
+    </div>
+  </section>
+
+  <div class="tape" aria-hidden="true"><div class="row"><ul><li>Comunicación<svg class="star"><use href="#st"/></svg></li><li>Oratoria<svg class="star"><use href="#st"/></svg></li><li>Liderazgo<svg class="star"><use href="#st"/></svg></li><li>Escucha<svg class="star"><use href="#st"/></svg></li><li>Habilidades blandas<svg class="star"><use href="#st"/></svg></li><li>Conversaciones difíciles<svg class="star"><use href="#st"/></svg></li><li>Equipos<svg class="star"><use href="#st"/></svg></li><li>Coaching<svg class="star"><use href="#st"/></svg></li></ul><ul><li>Comunicación<svg class="star"><use href="#st"/></svg></li><li>Oratoria<svg class="star"><use href="#st"/></svg></li><li>Liderazgo<svg class="star"><use href="#st"/></svg></li><li>Escucha<svg class="star"><use href="#st"/></svg></li><li>Habilidades blandas<svg class="star"><use href="#st"/></svg></li><li>Conversaciones difíciles<svg class="star"><use href="#st"/></svg></li><li>Equipos<svg class="star"><use href="#st"/></svg></li><li>Coaching<svg class="star"><use href="#st"/></svg></li></ul></div></div>
+
+  <section class="blk" id="te-pasa">
+    <div class="w">
+      <div class="head c">
+        <p class="kick">¿Te pasa?</p>
+        <h2>Lo técnico lo tenés resuelto. Lo que cuesta son las <em>personas</em>.</h2>
+      </div>
+      <ul class="pains">
+        <li><svg class="star" aria-hidden="true"><use href="#st"/></svg><span>Salís de una reunión sintiendo que nadie te escuchó.</span></li>
+        <li><svg class="star" aria-hidden="true"><use href="#st"/></svg><span>Hay una conversación difícil que venís esquivando hace semanas.</span></li>
+        <li><svg class="star" aria-hidden="true"><use href="#st"/></svg><span>Las reuniones con tu equipo no rinden lo que deberían.</span></li>
+        <li><svg class="star" aria-hidden="true"><use href="#st"/></svg><span>Hablar en público te da nervios y te trabás.</span></li>
+        <li><svg class="star" aria-hidden="true"><use href="#st"/></svg><span>Pasás los días apagando incendios en vez de liderar.</span></li>
+        <li><svg class="star" aria-hidden="true"><use href="#st"/></svg><span>Querés formarte, pero sin dejar todo lo que ya hacés.</span></li>
+      </ul>
+      <div class="answer">
+        <img class="stk s-hb" src="img/sticker-hb.webp" alt="" aria-hidden="true">
+        <p class="d">¿Sentís que no te <em>escuchan</em>?</p>
+        <p class="d2">Comunicar es una habilidad, y se aprende.</p>
+        <p class="muted">Las habilidades blandas no se aprenden en casa ni en la universidad, pero el trabajo y los vínculos las piden cada vez más.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="dip" id="diplomatura">
+    <div class="w">
+      <div class="head">
+        <img class="stk s-meg" src="img/sticker-meg.webp" alt="" aria-hidden="true">
+        <span class="tag">Se viene en 2027 · Dos caminos</span>
+        <h2>Diplomatura en Coaching <em>Sistémico</em></h2>
+        <p>Una formación con grupo y seguimiento, con herramientas que se usan al día siguiente. Soy entrenadora de la Diplomatura en Coaching Sistémico de Aprendo Coaching.</p>
+        <ul class="facts"><li>6 meses</li><li>1 encuentro por semana</li><li>1,5 a 2 h</li><li>Virtual o presencial</li></ul>
+      </div>
+      <div class="paths">
+        <article class="path pers">
+          <span class="tag">Para vos</span>
+          <h3>Coaching Sistémico <em>Personal</em></h3>
+          <p class="who">Habilidades blandas para uno mismo</p>
+          <p>Para tu desarrollo personal: cómo te comunicás, cómo escuchás y cómo te vinculás con los demás en tu día a día.</p>
+          <a class="btn o" href="https://wa.me/5493425847048?text=%C2%A1Hola%20Ro%21%20Quiero%20info%20de%20Coaching%20Sist%C3%A9mico%20Personal." target="_blank" rel="noopener">Quiero info de Personal</a>
+        </article>
+        <article class="path ejec">
+          <span class="tag">Para quienes lideran</span>
+          <h3>Coaching Sistémico <em>Ejecutivo</em></h3>
+          <p class="who">Liderazgo, equipos y empresas</p>
+          <p>Para quienes tienen personas a cargo y quieren liderar mejor: trabajo en equipo, conversaciones clave y gestión de personas en empresas e instituciones.</p>
+          <a class="btn o" href="https://wa.me/5493425847048?text=%C2%A1Hola%20Ro%21%20Quiero%20info%20de%20Coaching%20Sist%C3%A9mico%20Ejecutivo." target="_blank" rel="noopener">Quiero info de Ejecutivo</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk" id="talleres">
+    <div class="w">
+      <div class="head c">
+        <p class="kick">Talleres y capacitaciones</p>
+        <h2>Las conversaciones difíciles también se <em>aprenden</em></h2>
+      </div>
+      <div class="svc">
+        <article class="card pres">
+          <span class="tag">Presencial · Santa Fe</span>
+          <h3>Talleres <em>en vivo</em></h3>
+          <p>Una tarde para practicar esas conversaciones que venimos esquivando. Sin teoría de más: vamos a hablar, probar y llevarnos herramientas.</p>
+          <p class="muted small">Para asociaciones, mutuales, cámaras, escuelas y áreas de RSE. Viajo a otras ciudades.</p>
+          <a class="btn o" href="https://wa.me/5493425847048?text=%C2%A1Hola%20Ro%21%20Me%20interesa%20llevar%20un%20taller%20presencial." target="_blank" rel="noopener">Llevar un taller</a>
+        </article>
+        <article class="card virt">
+          <span class="tag">Online · Desde donde estés</span>
+          <h3>Talleres <em>virtuales</em></h3>
+          <p>Oratoria, comunicación, liderazgo y habilidades blandas para el día a día. Encuentros prácticos, con ejercicios y espacio para preguntar.</p>
+          <a class="btn o" href="https://wa.me/5493425847048?text=%C2%A1Hola%20Ro%21%20Quiero%20saber%20las%20pr%C3%B3ximas%20fechas%20de%20los%20talleres%20virtuales." target="_blank" rel="noopener">Ver próximas fechas</a>
+        </article>
+        <article class="card emp" id="empresas">
+          <span class="tag">Empresas e instituciones</span>
+          <h3>Equipos que <em>se hablan</em></h3>
+          <p>Los equipos no fallan por falta de conocimiento técnico; fallan en cómo se hablan. Jornadas prácticas y procesos de coaching organizacional.</p>
+          <p class="muted small">Comunicación interna, liderazgo, clima laboral y equipos.</p>
+          <a class="btn o" href="https://wa.me/5493425847048?text=%C2%A1Hola%20Ro%21%20Quiero%20pedir%20una%20propuesta%20para%20mi%20empresa%20o%20instituci%C3%B3n." target="_blank" rel="noopener">Pedir una propuesta</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk" id="como" style="padding-top:0">
+    <div class="w">
+      <div class="head c"><p class="kick">Cómo trabajo</p></div>
+      <div class="how-wrap">
+        <img class="stk s-ser" src="img/sticker-ser.webp" alt="" aria-hidden="true">
+        <div class="how">
+          <div><b>Práctico</b><p>Cada encuentro deja algo para usar al día siguiente: una pregunta, un paso, una forma de decir.</p></div>
+          <div><b>Cercano</b><p>De igual a igual, en un lenguaje simple y con ejemplos de todos los días.</p></div>
+          <div><b>Con respaldo</b><p>El Coaching Sistémico como método y la Lic. en Cs. de la Comunicación como base.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="sobre-mi">
+    <div class="w">
+      <figure class="tp" style="margin:0">
+        <div class="fr"><img src="img/ro-riberi-foto-2.jpg" alt="Retrato de Ro Riberi" width="480" height="526"></div>
+        <div class="t" aria-hidden="true">Comunicación<svg class="star"><use href="#st"/></svg>Liderazgo<svg class="star"><use href="#st"/></svg>Escucha</div>
+      </figure>
+      <div class="about-txt">
+        <p class="kick">Sobre mí</p>
+        <h2>Yo también estuve del otro <em>lado</em></h2>
+        <p>Venía de una formación técnica. El coaching me cambió la forma de ver el mundo y me llevó a estudiar la Licenciatura en Ciencias de la Comunicación.</p>
+        <p>Hoy enseño lo que a mí me hubiera servido aprender antes: a hablar, a escuchar y a liderar personas. Lo hago de forma práctica y cercana, para que puedas formarte sin dejar lo que ya hacés.</p>
+        <ul class="creds">
+          <li><svg class="star" aria-hidden="true"><use href="#st"/></svg>Entrenadora de la Diplomatura en Coaching Sistémico de Aprendo Coaching</li>
+          <li><svg class="star" aria-hidden="true"><use href="#st"/></svg>Estudiante de la Lic. en Cs. de la Comunicación</li>
+          <li><svg class="star" aria-hidden="true"><use href="#st"/></svg>Talleres en Santa Fe y online</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk" id="valores">
+    <div class="w">
+      <div class="head c">
+        <img class="stk s-len" src="img/sticker-len.webp" alt="" aria-hidden="true">
+        <p class="kick">Lo que me guía</p>
+        <h2>Lo que enseño, lo <em>practico</em></h2>
+      </div>
+      <ul class="vals">
+        <li><b>Comunicación</b><span>claridad y cuidado</span></li>
+        <li><b>Respeto</b><span>por cada proceso</span></li>
+        <li><b>Escucha</b><span>primero entender</span></li>
+        <li><b>Compromiso</b><span>con cada grupo</span></li>
+        <li><b>Coherencia</b><span>decir y hacer</span></li>
+        <li><b>Liderazgo</b><span>desde el vínculo</span></li>
+        <li><b>Cercanía</b><span>de igual a igual</span></li>
+        <li><b>Lenguaje</b><span>palabras que construyen</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="port" id="portfolio">
+    <div class="w">
+      <img class="port-img" src="img/sticker-cara.webp" alt="Ilustración del rostro de Ro Riberi">
+      <div class="port-txt">
+        <span class="tag">Portfolio</span>
+        <h2>Mirá lo que <em>hacemos</em></h2>
+        <p>Talleres, charlas, capacitaciones y contenido. Un recorrido por los grupos, equipos y lugares donde ya practicamos comunicar mejor.</p>
+        <ul class="chips"><li>Talleres</li><li>Charlas</li><li>Empresas</li><li>Contenido</li></ul>
+        <a class="btn r" href="#portfolio" aria-describedby="port-nota">Ver portfolio</a>
+        <p class="small muted" id="port-nota">Muy pronto vas a poder recorrerlo completo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="blk" id="viene">
+    <div class="w">
+      <div class="head c">
+        <img class="stk s-glo" src="img/sticker-glo.webp" alt="" aria-hidden="true">
+        <p class="kick">Lo que viene</p>
+        <h2>Esto recién <em>empieza</em></h2>
+      </div>
+      <div class="next">
+        <div class="nx"><span class="tag">Próximamente</span><h3>Comunidad</h3><p>Un espacio para seguir practicando, con clases, talleres grabados y gente que está en lo mismo que vos.</p><a href="https://wa.me/5493425847048?text=%C2%A1Hola%20Ro%21%20Avisame%20cuando%20abra%20la%20comunidad." target="_blank" rel="noopener">Avisame cuando abra</a></div>
+        <div class="nx"><span class="tag">Próximamente</span><h3>Canal de YouTube</h3><p>Videos sobre comunicación, liderazgo y habilidades blandas, para ver con tiempo y volver cuando lo necesites.</p><a href="https://wa.me/5493425847048?text=%C2%A1Hola%20Ro%21%20Quiero%20enterarme%20cuando%20abras%20el%20canal%20de%20YouTube." target="_blank" rel="noopener">Quiero enterarme</a></div>
+        <div class="nx"><span class="tag">Charlas</span><h3>Speaker</h3><p>Charlas sobre comunicación y liderazgo para eventos, jornadas y encuentros de equipos.</p><a href="https://wa.me/5493425847048?text=%C2%A1Hola%20Ro%21%20Quiero%20invitarte%20a%20dar%20una%20charla%20en%20un%20evento." target="_blank" rel="noopener">Invitame a tu evento</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="game" id="descuento">
+    <div class="w" id="game">
+      <span class="tag">Un regalo para vos</span>
+      <h2>Armá el rompecabezas y <em>descubrí</em> tu código</h2>
+      <p class="lead">Tocá dos piezas para cambiarlas de lugar. Cuando la imagen quede completa, aparece un código de 10% de descuento para cualquier taller, formación o servicio.</p>
+      <div class="board-wrap">
+        <div class="board" id="board" role="group" aria-label="Rompecabezas de 3 por 3"></div>
+        <div class="side">
+          <div class="ref" role="img" aria-label="Imagen completa de referencia"></div>
+          <small>Así queda</small>
+          <p class="moves" id="moves" aria-live="polite">0 movimientos</p>
+          <button class="copy" id="shuffle" type="button">Mezclar de nuevo</button>
+        </div>
+      </div>
+      <div class="prize" id="prize" hidden>
+        <h3>¡Lo <em>lograste</em>!</h3>
+        <p>Tu código de 10% de descuento es</p>
+        <p class="code" id="code"></p>
+        <p class="small">Vale para cualquier taller, formación o servicio. Mencionalo cuando me escribas.</p>
+        <div class="btns" style="justify-content:center">
+          <button class="copy" id="copycode" type="button">Copiar código</button>
+          <a class="btn r" id="usecode" href="#contacto" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Usar mi código</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="contacto">
+    <div class="w">
+      <img class="stk s-cha" src="img/sticker-charlamos.webp" alt="¿Charlamos?">
+      <h2>Contame qué te gustaría <em>trabajar</em></h2>
+      <p class="lead">Escribime y te paso la info que mejor te sirva.</p>
+      <div class="btns"><a class="btn c" href="https://wa.me/5493425847048?text=%C2%A1Hola%20Ro%21%20Vengo%20de%20tu%20p%C3%A1gina%20y%20quer%C3%ADa%20hacerte%20una%20consulta." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Escribime por WhatsApp</a></div>
+      <div class="wa"><span class="num" id="num">+54 9 342 584-7048</span><button class="copy" id="copy" type="button">Copiar número</button></div>
+      <div class="social">
+        <p>También estoy en</p>
+        <ul>
+          <li><a href="https://wa.me/5493425847048?text=%C2%A1Hola%20Ro%21%20Vengo%20de%20tu%20p%C3%A1gina%20y%20quer%C3%ADa%20hacerte%20una%20consulta." target="_blank" rel="noopener" aria-label="WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a></li>
+          <li><a href="#contacto" aria-label="Instagram (link pendiente)"><svg aria-hidden="true"><use href="#ig"/></svg></a></li>
+          <li><a href="#contacto" aria-label="TikTok (link pendiente)"><svg aria-hidden="true"><use href="#tt"/></svg></a></li>
+          <li><a href="#contacto" aria-label="LinkedIn (link pendiente)"><svg aria-hidden="true"><use href="#li"/></svg></a></li>
+          <li><a href="#contacto" aria-label="YouTube (link pendiente)"><svg aria-hidden="true"><use href="#yt"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="w">
+    <svg class="logo" role="img" aria-label="Logo Ro Riberi Comunicación y Coaching" xmlns="http://www.w3.org/2000/svg" viewBox="299 438 1359 1339"><g transform="translate(251.112 119.834) scale(0.718826)"><path d="M728.00 1493.31C704.48 1491.84 682.37 1483.86 665.50 1470.75C662.75 1468.61 653.36 1459.81 644.64 1451.18C627.86 1434.58 625.85 1431.74 620.61 1417.16C615.07 1401.72 614.90 1398.87 614.90 1320.00C614.90 1280.12 615.20 1230.40 615.57 1209.50C617.00 1127.44 610.89 1084.99 594.18 1060.78C581.04 1041.74 559.28 1032.77 519.41 1029.95C494.36 1028.18 476.25 1030.16 464.41 1035.98C453.91 1041.14 445.23 1052.29 440.67 1066.50C436.88 1078.34 361.71 1396.31 360.73 1404.66C359.17 1417.98 360.64 1423.97 366.98 1430.13C372.07 1435.08 377.98 1437.77 391.00 1441.08C398.02 1442.86 404.49 1443.86 451.95 1450.51C476.75 1453.99 480.59 1456.24 480.43 1467.18C480.34 1473.06 477.99 1476.68 472.44 1479.50C468.55 1481.47 466.52 1481.50 321.50 1481.50L174.50 1481.50 L170.51 1479.40C163.71 1475.84 162.11 1466.94 167.12 1460.57C169.55 1457.48 176.63 1453.75 183.00 1452.21C185.47 1451.60 196.39 1449.71 207.25 1448.01C235.47 1443.57 245.67 1440.56 255.15 1433.87C258.95 1431.19 264.55 1422.33 267.48 1414.36C270.05 1407.37 449.56 632.84 452.55 615.83C454.38 605.44 453.99 595.81 451.54 591.08C447.33 582.93 436.61 578.70 403.05 571.92C386.86 568.64 379.36 565.57 376.74 561.14C372.85 554.54 375.56 546.38 382.84 542.79L387.50 540.50 L536.50 540.21C696.63 539.90 698.48 539.95 726.50 545.08C771.21 553.27 807.25 571.09 837.12 599.76C863.39 624.98 880.61 656.36 889.51 695.28C895.53 721.63 895.51 760.76 889.46 790.50C879.47 839.56 853.23 884.58 810.41 926.15C770.90 964.50 714.82 996.62 654.50 1015.45C638.67 1020.39 636.00 1022.06 636.00 1027.01C636.00 1030.38 639.19 1033.26 651.51 1041.00C686.19 1062.79 701.04 1095.29 704.98 1158.00C705.61 1168.08 706.10 1209.20 706.13 1255.00C706.16 1298.72 706.62 1341.70 707.15 1350.50C708.73 1376.43 713.57 1401.33 719.16 1412.32C731.73 1437.06 752.84 1448.14 776.67 1442.51C780.17 1441.69 790.80 1437.03 801.17 1431.78C811.25 1426.68 820.20 1422.45 821.06 1422.40C823.13 1422.26 835.85 1412.79 848.94 1401.65C863.63 1389.15 896.02 1356.52 912.13 1338.00C976.45 1264.03 1009.26 1206.68 1016.02 1156.39C1017.55 1145.01 1016.81 1123.62 1014.61 1115.50C1013.71 1112.20 1011.12 1105.67 1008.85 1101.00C1001.50 1085.86 983.03 1070.03 966.50 1064.69C952.82 1060.28 933.56 1059.96 918.34 1063.89C895.29 1069.84 863.16 1087.42 828.30 1113.15C812.12 1125.09 807.39 1126.48 800.98 1121.13C798.12 1118.74 797.55 1117.59 797.55 1114.26C797.55 1108.25 801.51 1103.44 817.41 1090.17C864.24 1051.08 900.00 1030.28 936.00 1021.19C945.41 1018.81 948.31 1018.54 964.00 1018.57C980.20 1018.60 982.17 1018.81 990.50 1021.36C1037.02 1035.60 1071.97 1072.27 1082.89 1118.30C1086.01 1131.45 1087.14 1142.28 1087.13 1158.92C1087.09 1204.95 1069.58 1257.00 1037.51 1306.50C997.52 1368.20 939.94 1425.27 887.50 1455.19C851.16 1475.92 814.11 1488.81 782.00 1491.89C771.42 1492.90 736.35 1493.82 728.00 1493.31ZM1629.50 1492.96C1615.82 1491.64 1601.94 1487.66 1589.50 1481.49C1576.17 1474.87 1568.00 1468.84 1557.45 1457.83C1537.45 1436.96 1526.22 1411.03 1522.02 1376.00C1520.74 1365.38 1520.57 1300.41 1521.61 1220.50C1522.46 1154.56 1520.66 1122.72 1514.57 1095.86C1504.28 1050.50 1481.87 1033.94 1425.41 1029.95C1390.64 1027.49 1370.64 1031.96 1358.90 1044.80C1352.57 1051.73 1348.86 1059.07 1345.62 1071.05C1342.50 1082.61 1269.61 1388.30 1268.14 1396.00C1265.34 1410.63 1265.95 1421.70 1269.85 1427.00C1274.87 1433.82 1285.37 1438.71 1303.00 1442.42C1307.12 1443.28 1323.59 1445.78 1339.59 1447.96C1377.59 1453.14 1376.15 1452.88 1380.62 1455.38C1383.43 1456.95 1384.89 1458.66 1385.90 1461.57C1389.01 1470.50 1383.99 1478.76 1374.18 1480.87C1366.84 1482.44 1086.79 1482.48 1080.54 1480.91C1074.11 1479.29 1070.61 1475.18 1070.62 1469.24C1070.62 1463.35 1072.86 1459.75 1078.64 1456.36C1084.42 1452.98 1089.77 1451.68 1113.25 1448.00C1135.86 1444.45 1145.60 1442.11 1153.75 1438.25C1165.06 1432.91 1171.60 1423.30 1176.45 1404.88C1179.37 1393.80 1357.24 624.24 1358.88 615.58C1360.42 607.47 1360.28 599.62 1358.54 595.44C1357.74 593.52 1354.70 589.58 1351.79 586.68C1345.78 580.71 1341.54 579.00 1321.50 574.50C1307.75 571.42 1301.80 571.58 1287.19 575.42C1252.62 584.53 1208.47 616.42 1168.05 661.50C1125.06 709.45 1077.71 780.15 1055.53 829.50C1040.70 862.50 1034.24 887.17 1033.29 914.50C1032.64 933.33 1033.81 943.83 1037.88 955.64C1041.87 967.22 1046.23 974.22 1055.00 983.10C1065.67 993.90 1076.05 1000.04 1090.64 1004.17C1100.68 1007.01 1119.79 1007.24 1130.50 1004.65C1157.54 998.12 1189.02 978.45 1230.19 942.36C1243.52 930.67 1246.26 929.00 1252.05 929.00C1255.44 929.00 1256.83 929.63 1259.60 932.40C1266.77 939.57 1264.15 944.20 1238.66 969.52C1204.30 1003.65 1178.45 1023.49 1150.15 1037.46C1124.22 1050.25 1103.16 1055.04 1082.00 1052.96C1047.73 1049.59 1013.43 1030.96 991.04 1003.55C953.38 957.45 947.87 886.29 975.92 808.26C996.45 751.15 1039.30 685.72 1088.47 636.43C1131.00 593.78 1176.56 565.10 1224.00 551.12C1242.74 545.60 1254.84 543.55 1279.00 541.79C1301.02 540.19 1585.06 539.49 1602.00 541.00C1662.28 546.36 1707.50 565.21 1743.37 599.94C1774.54 630.11 1793.09 668.65 1799.01 715.50C1800.45 726.89 1800.44 756.56 1799.01 769.00C1792.90 821.79 1771.02 867.59 1730.89 911.60C1689.69 956.79 1628.63 994.18 1562.00 1015.03C1544.97 1020.36 1543.34 1021.20 1542.49 1025.02C1541.53 1029.41 1543.66 1032.03 1552.71 1037.60C1591.33 1061.33 1605.99 1090.68 1610.99 1154.30C1611.56 1161.46 1612.00 1202.79 1612.00 1247.94C1612.00 1359.18 1613.45 1380.00 1623.03 1406.25C1632.74 1432.86 1654.06 1446.99 1678.70 1443.16C1688.24 1441.68 1693.55 1439.27 1707.36 1430.15C1713.33 1426.21 1719.29 1422.71 1720.61 1422.38C1727.26 1420.71 1734.94 1425.50 1736.88 1432.52C1739.39 1441.63 1734.93 1452.29 1724.09 1463.02C1708.81 1478.15 1689.96 1487.70 1668.00 1491.43C1656.55 1493.37 1640.45 1494.01 1629.50 1492.96ZM574.54 994.47C629.55 987.46 680.26 961.35 721.58 918.78C765.12 873.91 789.68 823.10 797.11 762.50C798.70 749.55 798.69 713.32 797.09 700.50C794.45 679.24 789.26 660.66 781.45 644.50C767.28 615.15 750.21 598.31 723.00 586.81C700.20 577.18 674.29 572.85 639.50 572.84C608.59 572.84 592.16 575.82 574.00 584.75C558.92 592.17 547.44 604.98 542.58 619.83C540.49 626.20 471.53 924.61 469.98 933.99C467.66 948.00 470.35 962.83 476.94 972.41C484.49 983.38 499.29 990.97 520.00 994.48C530.76 996.31 560.20 996.30 574.54 994.47ZM1481.16 994.41C1554.34 984.98 1620.69 940.82 1664.53 872.38C1692.66 828.46 1706.79 775.39 1704.63 721.73C1703.00 681.35 1694.77 652.46 1677.45 626.39C1657.32 596.09 1627.25 580.20 1579.00 574.37C1562.06 572.33 1527.68 572.34 1514.50 574.40C1491.09 578.05 1475.18 584.94 1463.47 596.50C1455.11 604.75 1451.19 611.69 1447.51 624.74C1443.55 638.79 1377.27 926.69 1375.96 935.50C1373.90 949.45 1376.22 961.85 1382.75 971.77C1390.48 983.51 1405.09 991.11 1426.50 994.50C1438.15 996.35 1466.48 996.30 1481.16 994.41Z" fill="currentColor" fill-rule="evenodd"/></g><path d="M1550.34 1706.57C1544.33 1704.68 1540.31 1701.47 1538.99 1697.48C1537.36 1692.52 1539.01 1688.40 1545.01 1682.49C1547.75 1679.79 1550.00 1677.01 1550.00 1676.31C1550.00 1675.62 1548.70 1674.38 1547.12 1673.56C1544.21 1672.06 1543.02 1670.22 1542.98 1667.17C1542.96 1666.25 1545.78 1662.95 1549.23 1659.83L1555.50 1654.15 L1551.11 1650.38C1548.70 1648.31 1545.90 1644.79 1544.89 1642.56C1542.63 1637.60 1542.44 1628.58 1544.49 1623.68C1547.98 1615.33 1557.35 1610.08 1566.34 1611.42C1570.55 1612.05 1570.79 1611.95 1571.45 1609.35C1573.88 1599.65 1584.69 1595.83 1588.16 1603.44C1589.06 1605.43 1588.96 1606.42 1587.62 1608.46C1585.66 1611.45 1584.22 1611.61 1580.18 1609.29C1577.68 1607.86 1576.95 1607.80 1575.60 1608.91C1573.25 1610.87 1573.63 1613.26 1576.99 1617.48C1587.78 1631.07 1580.62 1652.45 1564.54 1654.65C1558.25 1655.51 1551.74 1660.93 1552.20 1664.91C1552.50 1667.48 1552.57 1667.50 1563.50 1668.03C1572.72 1668.48 1575.22 1668.97 1578.92 1671.03C1590.48 1677.49 1589.81 1695.00 1577.69 1702.72C1569.86 1707.71 1558.92 1709.25 1550.34 1706.57ZM1094.63 1704.93C1090.08 1701.35 1091.74 1693.00 1097.00 1693.00C1098.02 1693.00 1099.98 1694.43 1101.35 1696.19C1104.62 1700.36 1106.04 1699.21 1109.02 1689.95C1112.39 1679.46 1111.58 1674.07 1102.10 1644.00C1094.13 1618.71 1092.37 1615.00 1088.39 1615.00C1087.63 1615.00 1087.00 1614.33 1087.00 1613.50C1087.00 1612.25 1089.06 1612.00 1099.50 1612.00C1109.50 1612.00 1112.00 1612.28 1112.00 1613.39C1112.00 1614.19 1110.49 1615.06 1108.45 1615.44C1106.49 1615.81 1104.63 1616.79 1104.31 1617.63C1103.50 1619.74 1116.07 1661.14 1117.39 1660.70C1117.97 1660.51 1120.39 1654.08 1122.75 1646.43C1131.84 1617.02 1131.80 1617.45 1126.06 1615.52C1120.39 1613.61 1122.76 1612.50 1132.50 1612.50C1142.33 1612.50 1144.39 1613.46 1139.63 1615.81C1136.16 1617.53 1135.77 1618.51 1122.34 1659.93C1110.07 1697.80 1108.53 1701.65 1104.39 1704.91C1101.02 1707.56 1097.99 1707.56 1094.63 1704.93ZM1569.70 1702.90C1577.42 1699.16 1581.20 1689.15 1577.54 1682.09C1575.32 1677.79 1569.96 1675.71 1562.37 1676.19C1556.56 1676.56 1555.65 1676.94 1552.02 1680.49C1547.41 1684.99 1545.55 1689.66 1546.55 1694.22C1547.63 1699.15 1549.14 1701.08 1553.50 1703.10C1558.78 1705.55 1564.38 1705.48 1569.70 1702.90ZM439.17 1679.09C430.09 1675.96 422.04 1666.24 418.43 1654.06C415.16 1643.06 415.00 1620.70 418.13 1611.03C421.77 1599.77 428.37 1590.77 436.14 1586.47C440.94 1583.81 442.39 1583.51 450.00 1583.56C456.30 1583.60 459.53 1584.12 462.50 1585.56L466.50 1587.51 L466.78 1599.85C467.11 1614.24 465.99 1615.40 462.32 1604.44C459.10 1594.82 457.01 1591.18 453.38 1588.93C444.99 1583.73 435.27 1589.85 430.06 1603.62C425.52 1615.61 424.72 1642.56 428.53 1655.00C434.09 1673.12 444.62 1681.19 454.71 1675.04C458.61 1672.66 461.14 1667.87 463.60 1658.22C464.97 1652.84 465.85 1651.02 466.98 1651.24C468.26 1651.49 468.45 1653.41 468.15 1663.52C467.94 1670.74 467.34 1675.96 466.65 1676.66C464.79 1678.55 455.05 1681.00 449.57 1680.97C446.78 1680.95 442.10 1680.11 439.17 1679.09ZM493.25 1678.90C472.24 1668.50 472.30 1623.26 493.34 1613.08C507.12 1606.41 520.98 1617.83 524.19 1638.50C528.34 1665.20 511.09 1687.73 493.25 1678.90ZM638.30 1679.04C632.28 1675.37 632.00 1673.87 632.00 1645.13C632.00 1630.85 631.73 1618.45 631.39 1617.58C631.06 1616.71 629.82 1615.99 628.64 1615.98C627.46 1615.98 625.83 1615.55 625.01 1615.03C622.01 1613.13 625.53 1611.90 633.10 1612.20L640.50 1612.50 L641.00 1641.00C641.27 1656.67 641.86 1670.23 642.31 1671.11C643.29 1673.08 647.28 1675.00 650.40 1675.00C653.66 1675.00 659.03 1671.11 661.45 1667.00C663.31 1663.82 663.53 1661.55 663.82 1642.11C664.00 1630.34 663.89 1619.70 663.58 1618.47C663.18 1616.86 662.01 1616.04 659.45 1615.56C652.93 1614.33 656.02 1612.50 664.58 1612.50L672.50 1612.50 L673.00 1640.91L673.50 1669.32 L676.68 1670.41C681.50 1672.06 681.58 1672.77 677.09 1673.98C674.83 1674.59 671.46 1676.42 669.60 1678.04C667.75 1679.67 665.96 1681.00 665.62 1681.00C665.28 1681.00 665.00 1679.23 665.00 1677.06C665.00 1671.89 663.67 1671.26 659.73 1674.58C652.33 1680.83 644.06 1682.55 638.30 1679.04ZM792.50 1679.39C784.52 1675.02 780.65 1667.91 779.04 1654.67C775.95 1629.18 789.38 1608.73 807.45 1611.44C814.33 1612.47 815.00 1613.64 815.00 1624.57C815.00 1632.16 814.72 1634.00 813.54 1634.00C812.60 1634.00 811.35 1631.52 810.01 1627.04C807.73 1619.39 803.93 1614.00 800.81 1614.00C797.45 1614.00 792.31 1620.09 790.64 1626.07C787.07 1638.79 787.77 1657.77 792.15 1666.81C793.51 1669.61 795.41 1671.71 797.52 1672.71C804.11 1675.85 809.77 1671.77 812.88 1661.63C815.35 1653.60 817.55 1652.70 816.61 1660.12C815.77 1666.72 811.43 1675.74 807.82 1678.34C804.20 1680.97 796.36 1681.50 792.50 1679.39ZM832.50 1680.15C827.00 1678.36 824.00 1674.15 824.00 1668.24C824.00 1659.50 831.34 1650.47 842.87 1645.02C846.52 1643.30 850.17 1641.53 851.00 1641.09C852.11 1640.50 852.58 1638.11 852.80 1631.89C853.14 1622.13 852.67 1619.67 849.97 1616.97C845.25 1612.25 839.03 1616.33 836.36 1625.91C834.33 1633.22 831.83 1636.23 828.16 1635.81C822.28 1635.13 825.19 1624.41 833.11 1617.64C840.76 1611.09 852.21 1609.21 857.22 1613.67C861.55 1617.53 862.00 1620.58 862.00 1646.35C862.00 1666.96 862.24 1670.95 863.52 1672.02C864.76 1673.05 865.40 1672.95 867.02 1671.48C868.11 1670.50 869.01 1668.75 869.01 1667.60C869.04 1663.81 870.21 1661.00 871.75 1661.00C873.02 1661.00 873.16 1661.97 872.60 1666.72C871.83 1673.30 869.65 1677.49 865.79 1679.79C860.99 1682.67 857.04 1679.98 853.60 1671.50C853.37 1670.95 851.49 1672.24 849.41 1674.38C843.83 1680.11 838.24 1682.02 832.50 1680.15ZM892.00 1679.88C890.62 1679.34 888.00 1677.45 886.16 1675.69C879.25 1669.07 876.49 1659.62 877.25 1645.13C878.09 1629.09 883.45 1618.45 893.10 1613.64C898.99 1610.70 904.37 1610.29 909.37 1612.38L912.68 1613.77 L913.35 1623.08C914.32 1636.75 911.75 1638.11 908.04 1625.89C903.59 1611.27 895.77 1610.11 889.91 1623.21C887.76 1628.03 887.55 1629.89 887.52 1644.00C887.50 1661.52 888.81 1666.98 894.15 1671.47C900.76 1677.03 907.94 1672.74 911.46 1661.14C912.53 1657.60 913.88 1655.00 914.66 1655.00C915.40 1655.00 915.99 1655.34 915.99 1655.75C915.93 1658.68 912.57 1669.99 910.86 1673.04C907.19 1679.56 898.83 1682.59 892.00 1679.88ZM967.93 1679.02C962.72 1676.27 957.57 1670.09 954.90 1663.38C952.91 1658.41 952.55 1655.73 952.55 1646.00C952.55 1636.27 952.91 1633.59 954.90 1628.62C960.34 1614.96 972.10 1608.09 982.55 1612.46C993.33 1616.96 1000.94 1635.18 998.94 1651.73C997.83 1660.93 996.29 1665.27 992.02 1671.23C985.53 1680.30 976.10 1683.34 967.93 1679.02ZM1194.00 1679.53C1180.24 1675.06 1171.26 1658.76 1170.24 1636.42C1169.31 1616.09 1173.32 1602.75 1183.42 1592.49C1192.59 1583.19 1202.25 1580.85 1214.99 1584.84L1220.48 1586.57 L1221.27 1592.03C1222.35 1599.45 1221.79 1611.24 1220.35 1611.72C1219.67 1611.94 1218.12 1608.87 1216.60 1604.30C1213.24 1594.23 1210.81 1590.35 1206.62 1588.35C1198.37 1584.42 1188.40 1591.53 1184.20 1604.35C1179.76 1617.86 1179.08 1639.42 1182.65 1653.50C1184.72 1661.68 1189.66 1670.64 1193.86 1673.84C1198.72 1677.55 1206.64 1677.63 1210.51 1674.00C1214.11 1670.64 1214.97 1668.86 1217.52 1659.50C1219.01 1654.02 1220.22 1651.40 1221.35 1651.18C1222.79 1650.89 1223.00 1652.09 1223.00 1660.80C1223.00 1675.16 1222.61 1676.45 1217.65 1678.46C1211.85 1680.80 1199.63 1681.36 1194.00 1679.53ZM1248.41 1679.58C1242.06 1676.81 1235.78 1667.91 1233.04 1657.79C1232.24 1654.86 1231.92 1649.40 1232.17 1643.29C1232.51 1635.27 1233.08 1632.41 1235.35 1627.50C1243.27 1610.28 1258.03 1605.99 1269.14 1617.67C1275.96 1624.84 1278.98 1633.54 1278.98 1646.00C1278.98 1669.90 1263.99 1686.36 1248.41 1679.58ZM1293.27 1679.52C1289.60 1677.92 1286.01 1672.72 1286.01 1669.00C1286.02 1659.49 1294.37 1649.71 1307.33 1644.01L1315.00 1640.64 L1315.00 1630.27C1315.00 1620.60 1314.84 1619.74 1312.55 1617.45C1307.35 1612.26 1301.25 1616.21 1298.44 1626.58C1296.52 1633.67 1293.96 1636.42 1289.81 1635.83C1284.96 1635.14 1286.76 1626.55 1293.14 1619.98C1297.76 1615.21 1306.00 1611.02 1310.78 1611.01C1315.90 1610.99 1320.67 1613.47 1322.64 1617.17C1324.15 1620.02 1324.48 1624.26 1324.95 1646.50C1325.48 1671.52 1325.57 1672.50 1327.47 1672.50C1329.87 1672.50 1331.97 1668.67 1331.99 1664.25C1332.00 1661.91 1332.46 1661.00 1333.64 1661.00C1335.04 1661.00 1335.20 1661.89 1334.72 1667.15C1334.13 1673.71 1332.09 1677.49 1327.83 1679.90C1323.73 1682.23 1320.17 1680.64 1317.87 1675.44C1315.73 1670.61 1315.07 1670.57 1311.27 1675.09C1306.71 1680.51 1299.59 1682.26 1293.27 1679.52ZM1353.50 1679.43C1345.78 1675.42 1341.68 1668.12 1339.84 1655.13C1336.41 1630.90 1349.56 1609.34 1366.60 1611.26C1369.01 1611.53 1372.10 1612.49 1373.49 1613.40C1375.88 1614.97 1376.00 1615.50 1376.00 1624.52C1376.00 1636.81 1374.27 1637.32 1370.55 1626.14C1366.55 1614.13 1361.98 1611.17 1356.26 1616.89C1352.23 1620.92 1349.93 1628.77 1349.28 1640.70C1348.63 1652.58 1350.05 1661.60 1353.54 1667.61C1356.13 1672.08 1360.56 1674.58 1364.25 1673.65C1368.92 1672.48 1370.96 1669.32 1375.50 1656.25C1376.16 1654.36 1378.00 1654.75 1378.00 1656.79C1378.00 1660.64 1374.78 1670.69 1372.39 1674.33C1368.31 1680.51 1359.94 1682.78 1353.50 1679.43ZM531.00 1678.67C531.00 1677.91 532.46 1676.87 534.25 1676.36L537.50 1675.43 L537.50 1649.50L537.50 1623.57 L534.22 1622.63C530.15 1621.47 530.47 1620.17 535.23 1618.53C537.24 1617.84 540.30 1616.09 542.03 1614.63C545.88 1611.39 547.00 1611.94 547.00 1617.06C547.00 1621.69 548.55 1622.17 551.92 1618.58C555.44 1614.84 563.65 1611.69 568.28 1612.31C572.34 1612.85 576.53 1615.96 577.55 1619.16C578.39 1621.80 580.66 1621.44 585.02 1617.99C595.12 1609.99 604.62 1610.14 609.61 1618.39C611.30 1621.17 611.55 1624.35 612.00 1648.47L612.50 1675.44 L616.50 1676.56C618.70 1677.18 620.39 1678.09 620.25 1678.59C620.12 1679.09 614.38 1679.63 607.50 1679.78C596.83 1680.02 595.00 1679.84 595.00 1678.53C595.00 1677.67 595.87 1677.00 597.00 1677.00C598.10 1677.00 599.90 1676.10 601.00 1675.00C602.88 1673.12 603.00 1671.68 602.98 1651.25C602.95 1627.74 602.27 1622.45 598.94 1619.75C594.64 1616.27 587.50 1618.71 582.59 1625.32C580.61 1628.00 580.50 1629.36 580.50 1651.79L580.50 1675.43 L584.31 1676.50C591.17 1678.43 588.32 1679.49 575.50 1679.78C565.66 1680.00 563.00 1679.78 563.00 1678.74C563.00 1678.01 564.45 1676.98 566.22 1676.46C568.38 1675.82 569.66 1674.68 570.12 1673.00C571.12 1669.34 571.06 1631.27 570.05 1626.04C568.93 1620.21 565.85 1617.62 560.84 1618.29C556.14 1618.93 552.74 1621.46 549.83 1626.50C547.67 1630.25 547.50 1631.77 547.17 1650.50C546.97 1662.54 547.23 1671.55 547.85 1673.13C548.58 1675.04 549.92 1676.02 552.68 1676.67C559.65 1678.32 556.18 1679.50 543.50 1679.78C533.38 1680.01 531.00 1679.80 531.00 1678.67ZM685.00 1678.95C685.00 1678.37 686.36 1677.42 688.02 1676.84C689.68 1676.26 691.48 1674.97 692.02 1673.96C692.58 1672.92 693.00 1662.04 693.00 1648.62C693.00 1625.46 692.97 1625.09 690.78 1623.56C689.56 1622.70 687.72 1622.00 686.69 1622.00C683.75 1622.00 685.23 1619.91 689.13 1618.57C691.08 1617.90 694.26 1616.14 696.18 1614.67C698.11 1613.20 699.98 1612.00 700.34 1612.00C700.70 1612.00 701.00 1614.03 701.00 1616.50C701.00 1621.73 701.96 1622.06 706.36 1618.35C716.73 1609.58 728.84 1610.03 733.06 1619.32C734.76 1623.06 734.96 1626.13 734.99 1648.50C735.01 1662.25 735.36 1674.02 735.77 1674.66C736.17 1675.29 737.97 1676.19 739.76 1676.66C746.42 1678.38 742.99 1679.50 731.00 1679.50C719.00 1679.50 715.66 1678.43 721.94 1676.60C723.85 1676.04 725.25 1674.86 725.59 1673.52C725.89 1672.31 725.99 1660.42 725.82 1647.08L725.50 1622.82 L722.57 1620.30C720.16 1618.23 718.93 1617.88 715.66 1618.32C710.41 1619.02 707.01 1621.63 704.23 1627.06C702.05 1631.33 701.97 1632.33 702.23 1653.50L702.50 1675.50 L706.75 1676.44C709.10 1676.96 711.00 1677.97 711.00 1678.69C711.00 1679.70 708.04 1680.00 698.00 1680.00C689.57 1680.00 685.00 1679.63 685.00 1678.95ZM748.00 1678.53C748.00 1677.69 748.85 1677.00 749.89 1677.00C750.93 1677.00 752.74 1676.21 753.92 1675.25C756.01 1673.54 756.05 1672.99 755.78 1648.59L755.50 1623.68 L752.32 1622.59C747.49 1620.93 747.50 1620.36 752.42 1618.68C754.91 1617.83 758.47 1615.98 760.32 1614.57C762.17 1613.16 763.98 1612.00 764.34 1612.00C764.70 1612.00 765.01 1625.84 765.02 1642.75C765.02 1659.66 765.36 1674.02 765.77 1674.66C766.17 1675.29 767.97 1676.19 769.76 1676.66C776.34 1678.36 772.97 1679.50 760.50 1679.78C749.83 1680.02 748.00 1679.84 748.00 1678.53ZM921.22 1678.85C921.44 1678.18 923.17 1677.12 925.06 1676.48L928.50 1675.32 L928.50 1649.45L928.50 1623.57 L925.22 1622.63C921.14 1621.46 921.47 1620.17 926.29 1618.51C928.33 1617.81 931.55 1616.06 933.44 1614.62C935.32 1613.18 937.10 1612.00 937.39 1612.00C937.68 1612.00 938.05 1625.99 938.21 1643.08C938.48 1672.51 938.60 1674.24 940.44 1675.58C941.51 1676.36 943.46 1677.00 944.77 1677.00C946.24 1677.00 947.01 1677.48 946.75 1678.25C946.46 1679.14 942.69 1679.58 933.57 1679.78C923.92 1679.99 920.91 1679.77 921.22 1678.85ZM1005.55 1679.09C1005.24 1678.58 1006.68 1677.34 1008.74 1676.34L1012.50 1674.50 L1012.78 1651.00C1012.94 1638.08 1012.82 1626.51 1012.52 1625.29C1012.14 1623.73 1010.96 1622.90 1008.49 1622.43C1003.98 1621.59 1004.07 1620.46 1008.75 1618.94C1010.81 1618.27 1014.14 1616.43 1016.14 1614.86C1018.15 1613.29 1020.06 1612.00 1020.39 1612.00C1020.73 1612.00 1021.00 1613.77 1021.00 1615.94C1021.00 1618.11 1021.46 1620.17 1022.02 1620.51C1022.58 1620.86 1024.79 1619.75 1026.93 1618.06C1037.60 1609.61 1048.99 1610.14 1053.33 1619.28C1054.75 1622.29 1055.00 1626.56 1055.00 1648.34C1055.00 1673.61 1055.02 1673.90 1057.22 1675.44C1058.44 1676.30 1060.47 1677.00 1061.72 1677.00C1063.10 1677.00 1064.00 1677.60 1064.00 1678.53C1064.00 1679.84 1062.17 1680.02 1051.50 1679.78C1038.79 1679.50 1036.06 1678.50 1042.26 1676.41L1045.50 1675.32 L1045.50 1649.07L1045.50 1622.82 L1042.57 1620.30C1040.16 1618.23 1038.93 1617.88 1035.66 1618.32C1030.42 1619.02 1027.01 1621.63 1024.25 1627.02C1022.13 1631.17 1022.00 1632.63 1022.00 1652.13C1022.00 1663.52 1022.27 1673.55 1022.61 1674.42C1022.95 1675.32 1024.92 1676.28 1027.11 1676.63C1029.44 1677.01 1031.00 1677.81 1031.00 1678.63C1031.00 1679.72 1028.44 1680.00 1018.56 1680.00C1011.72 1680.00 1005.86 1679.59 1005.55 1679.09ZM1383.52 1679.03C1382.95 1678.12 1386.76 1676.00 1388.96 1676.00C1389.41 1676.00 1390.06 1675.29 1390.39 1674.42C1390.73 1673.55 1391.00 1654.44 1391.00 1631.95L1391.00 1591.06 L1387.75 1590.22C1385.96 1589.75 1384.50 1588.81 1384.50 1588.13C1384.50 1587.16 1397.53 1581.00 1399.57 1581.00C1399.81 1581.00 1400.00 1589.78 1400.00 1600.50C1400.00 1611.75 1400.39 1620.00 1400.92 1620.00C1401.43 1620.00 1403.19 1618.87 1404.82 1617.50C1409.01 1613.98 1415.88 1611.05 1420.00 1611.03C1421.92 1611.02 1424.99 1611.92 1426.81 1613.03C1432.52 1616.51 1433.00 1619.10 1433.00 1646.40C1433.00 1659.86 1433.43 1672.00 1433.95 1673.38C1434.64 1675.18 1435.92 1676.08 1438.45 1676.56C1440.49 1676.94 1442.00 1677.81 1442.00 1678.61C1442.00 1679.72 1439.50 1680.00 1429.50 1680.00C1419.65 1680.00 1417.00 1679.71 1417.00 1678.64C1417.00 1677.90 1418.46 1676.87 1420.25 1676.36L1423.50 1675.43 L1423.77 1649.96C1424.06 1622.24 1423.71 1619.95 1418.91 1617.96C1413.13 1615.57 1406.27 1618.71 1402.69 1625.40C1400.66 1629.20 1400.48 1631.10 1400.18 1651.57C1399.84 1675.65 1399.71 1675.10 1405.75 1676.66C1407.54 1677.12 1409.01 1677.95 1409.01 1678.50C1409.01 1679.88 1384.36 1680.39 1383.52 1679.03ZM1446.50 1679.00C1445.96 1678.12 1447.09 1677.49 1452.77 1675.50C1453.75 1675.15 1453.98 1669.38 1453.77 1649.31L1453.50 1623.57 L1450.22 1622.63C1446.20 1621.48 1446.46 1620.17 1451.04 1618.60C1452.95 1617.94 1456.31 1616.18 1458.51 1614.69L1462.50 1611.97 L1463.00 1643.07C1463.47 1672.38 1463.61 1674.25 1465.44 1675.58C1466.51 1676.36 1468.42 1677.00 1469.69 1677.00C1471.08 1677.00 1472.00 1677.60 1472.00 1678.50C1472.00 1679.75 1469.95 1680.00 1459.56 1680.00C1452.33 1680.00 1446.86 1679.58 1446.50 1679.00ZM1476.00 1678.71C1476.00 1678.00 1477.45 1676.98 1479.22 1676.46C1481.38 1675.82 1482.66 1674.68 1483.12 1673.00C1484.17 1669.14 1484.12 1628.45 1483.06 1625.66C1482.45 1624.05 1481.04 1622.95 1479.01 1622.50C1475.07 1621.64 1475.53 1620.15 1480.23 1618.53C1482.24 1617.84 1485.30 1616.09 1487.03 1614.63C1490.88 1611.39 1492.00 1611.94 1492.00 1617.06C1492.00 1621.69 1493.55 1622.17 1496.92 1618.58C1503.05 1612.06 1515.44 1610.26 1520.65 1615.13C1525.36 1619.53 1525.48 1620.27 1526.00 1648.47L1526.50 1675.44 L1530.31 1676.51C1537.18 1678.43 1534.32 1679.49 1521.50 1679.78C1510.83 1680.02 1509.00 1679.84 1509.00 1678.53C1509.00 1677.69 1509.80 1677.00 1510.78 1677.00C1511.76 1677.00 1513.56 1676.30 1514.78 1675.44C1516.97 1673.91 1517.00 1673.56 1516.94 1650.69C1516.91 1635.47 1516.48 1626.31 1515.69 1624.03C1512.82 1615.68 1502.24 1616.36 1495.59 1625.32C1493.61 1628.00 1493.50 1629.36 1493.50 1651.82L1493.50 1675.50 L1497.75 1676.44C1500.10 1676.96 1502.00 1677.97 1502.00 1678.69C1502.00 1679.70 1499.04 1680.00 1489.00 1680.00C1479.04 1680.00 1476.00 1679.70 1476.00 1678.71ZM505.92 1676.54C512.62 1673.08 516.37 1654.54 514.17 1635.79C512.38 1620.53 508.32 1614.00 500.63 1614.00C497.20 1614.00 492.53 1618.21 490.60 1623.05C486.66 1632.89 486.66 1659.11 490.60 1668.95C492.53 1673.79 497.20 1678.00 500.63 1678.00C501.99 1678.00 504.37 1677.34 505.92 1676.54ZM982.61 1674.90C987.16 1670.62 988.50 1664.05 988.50 1646.00C988.50 1623.65 985.84 1616.12 977.34 1614.42C967.53 1612.46 962.00 1623.83 962.00 1646.00C962.00 1668.07 967.11 1678.90 976.89 1677.55C978.76 1677.29 981.33 1676.10 982.61 1674.90ZM1260.04 1676.48C1266.02 1673.39 1269.01 1663.10 1268.98 1645.70C1268.95 1623.88 1263.78 1613.01 1254.11 1614.43C1249.54 1615.09 1246.43 1618.25 1244.28 1624.39C1241.63 1631.99 1241.70 1660.38 1244.39 1667.50C1248.00 1677.06 1253.17 1680.03 1260.04 1676.48ZM846.07 1672.29C850.94 1668.19 852.95 1662.80 852.98 1653.81C852.99 1649.58 852.57 1645.85 852.03 1645.52C850.73 1644.72 843.18 1648.59 839.66 1651.86C835.50 1655.73 833.73 1659.79 833.64 1665.66C833.51 1674.70 839.44 1677.86 846.07 1672.29ZM1307.81 1672.98C1312.83 1669.91 1314.95 1664.23 1314.98 1653.75C1314.99 1648.94 1314.82 1645.00 1314.61 1645.00C1314.39 1645.00 1312.48 1645.79 1310.35 1646.75C1300.41 1651.24 1296.00 1657.15 1296.00 1665.96C1296.00 1674.33 1300.85 1677.22 1307.81 1672.98ZM1566.79 1650.43C1570.39 1647.91 1572.20 1642.33 1572.31 1633.45C1572.38 1626.79 1571.98 1624.53 1569.95 1620.45C1562.11 1604.62 1548.81 1620.34 1553.00 1640.48C1554.98 1650.04 1561.08 1654.44 1566.79 1650.43ZM960.44 1600.90C959.61 1599.56 960.06 1599.14 972.36 1589.62C982.55 1581.73 986.17 1579.99 988.90 1581.70C991.21 1583.14 991.43 1587.32 989.30 1589.12C987.63 1590.54 963.08 1602.00 961.73 1602.00C961.39 1602.00 960.81 1601.51 960.44 1600.90ZM756.07 1596.37C754.93 1594.92 754.00 1592.95 754.00 1592.00C754.00 1589.17 757.91 1585.00 760.57 1585.00C763.90 1585.00 767.00 1588.37 767.00 1592.00C767.00 1598.41 759.91 1601.24 756.07 1596.37ZM930.05 1597.24C927.00 1594.77 926.95 1589.27 929.95 1586.84C934.63 1583.05 940.00 1585.81 940.00 1592.00C940.00 1598.13 934.63 1600.95 930.05 1597.24ZM1455.22 1597.44C1453.57 1596.29 1453.00 1594.88 1453.00 1592.00C1453.00 1589.12 1453.57 1587.71 1455.22 1586.56C1459.95 1583.24 1465.33 1586.14 1465.33 1592.00C1465.33 1597.86 1459.95 1600.76 1455.22 1597.44ZM771.00 1488.64C756.03 1485.38 745.81 1475.37 739.88 1458.16C730.84 1431.88 731.76 1371.94 741.56 1347.68C749.72 1327.51 767.40 1318.11 791.50 1321.12C816.09 1324.20 828.22 1340.21 833.12 1376.00C834.89 1388.97 834.56 1424.33 832.55 1437.50C827.86 1468.10 816.18 1484.10 795.28 1488.53C787.21 1490.24 778.55 1490.28 771.00 1488.64ZM631.24 1405.25L631.50 1323.50 L653.00 1323.20C686.98 1322.72 697.95 1324.71 709.87 1333.49C723.18 1343.28 729.30 1359.97 726.84 1379.78C724.71 1396.97 714.15 1409.32 698.07 1413.46C691.96 1415.03 691.80 1416.72 697.69 1417.49C708.85 1418.95 716.98 1424.17 720.81 1432.32C723.46 1437.96 725.65 1448.81 728.37 1469.75L730.61 1487.00 L710.90 1487.00L691.19 1487.00 L690.62 1482.25C690.31 1479.64 689.77 1473.90 689.44 1469.50C688.35 1455.38 686.04 1441.99 683.98 1437.96C681.89 1433.86 678.72 1431.71 673.25 1430.67L670.00 1430.05 L670.00 1458.53L670.00 1487.00 L650.49 1487.00L630.99 1487.00 L631.24 1405.25ZM881.24 1405.25L881.50 1323.50 L903.00 1323.20C936.98 1322.72 947.95 1324.71 959.87 1333.49C969.82 1340.81 975.42 1351.10 977.01 1364.97C979.81 1389.39 968.59 1408.18 948.07 1413.46C941.96 1415.03 941.80 1416.72 947.69 1417.49C955.92 1418.57 961.24 1421.01 966.04 1425.92C972.90 1432.93 974.18 1437.83 979.33 1476.75L980.69 1487.00 L960.84 1487.00C949.93 1487.00 941.00 1486.66 941.00 1486.25C940.99 1485.84 940.31 1478.30 939.47 1469.50C936.42 1437.45 934.44 1432.71 923.25 1430.65L920.00 1430.05 L920.00 1458.53L920.00 1487.00 L900.49 1487.00L880.99 1487.00 L881.24 1405.25ZM988.00 1405.00L988.00 1323.00 L1007.50 1323.00L1027.00 1323.00 L1027.00 1405.00L1027.00 1487.00 L1007.50 1487.00L988.00 1487.00 L988.00 1405.00ZM1037.00 1404.97L1037.00 1322.78 L1065.25 1323.27C1094.90 1323.80 1098.28 1324.25 1108.28 1328.98C1124.16 1336.51 1133.08 1355.20 1130.00 1374.49C1127.62 1389.38 1120.23 1397.36 1105.07 1401.41C1102.63 1402.06 1100.47 1403.08 1100.28 1403.66C1100.08 1404.25 1102.48 1405.23 1105.71 1405.86C1118.22 1408.33 1129.16 1415.79 1133.10 1424.55C1136.26 1431.59 1137.49 1442.16 1136.15 1450.80C1133.52 1467.71 1124.55 1478.08 1107.72 1483.66C1099.61 1486.35 1099.09 1486.39 1068.25 1486.78L1037.00 1487.17 L1037.00 1404.97ZM1143.00 1404.99L1143.00 1322.98 L1179.25 1323.24L1215.50 1323.50 L1215.50 1339.00L1215.50 1354.50 L1198.75 1354.77L1182.00 1355.05 L1182.00 1372.52L1182.00 1390.00 L1195.50 1390.00L1209.00 1390.00 L1209.00 1404.00L1209.00 1418.00 L1195.50 1418.00L1182.00 1418.00 L1182.00 1437.00L1182.00 1456.00 L1199.00 1456.00L1216.00 1456.00 L1216.00 1471.50L1216.00 1487.00 L1179.50 1487.00L1143.00 1487.00 L1143.00 1404.99ZM1223.00 1404.89L1223.00 1322.78 L1251.25 1323.25C1274.43 1323.64 1280.49 1324.04 1285.00 1325.47C1307.24 1332.54 1318.95 1348.42 1318.99 1371.54C1319.01 1385.03 1314.44 1397.78 1307.34 1404.00C1302.54 1408.22 1295.58 1412.06 1290.29 1413.41C1283.47 1415.15 1283.89 1416.60 1291.60 1417.94C1303.99 1420.10 1310.20 1425.23 1314.00 1436.45C1315.68 1441.40 1322.00 1480.16 1322.00 1485.51C1322.00 1486.78 1319.07 1487.00 1302.14 1487.00L1282.27 1487.00 L1281.57 1476.25C1280.80 1464.53 1278.49 1445.62 1277.46 1442.47C1274.95 1434.87 1271.31 1431.47 1265.00 1430.85L1261.50 1430.50 L1261.23 1458.75L1260.97 1487.00 L1241.98 1487.00L1223.00 1487.00 L1223.00 1404.89ZM1329.24 1405.25L1329.50 1323.50 L1349.00 1323.50L1368.50 1323.50 L1368.76 1405.25L1369.01 1487.00 L1349.00 1487.00L1328.99 1487.00 L1329.24 1405.25ZM786.44 1459.85C789.74 1458.34 792.50 1452.32 794.16 1443.00C796.22 1431.48 795.89 1376.08 793.70 1365.64C791.74 1356.28 789.38 1351.86 785.64 1350.54C781.98 1349.26 780.04 1350.54 777.28 1356.06C773.35 1363.94 772.51 1373.12 772.60 1407.50C772.70 1450.36 774.29 1458.00 783.70 1460.94C783.81 1460.97 785.05 1460.48 786.44 1459.85ZM1085.93 1456.92C1094.47 1455.09 1098.75 1447.40 1097.71 1435.79C1096.69 1424.40 1089.66 1417.05 1079.75 1417.02L1075.00 1417.00 L1075.00 1437.50L1075.00 1458.00 L1077.95 1458.00C1079.57 1458.00 1083.16 1457.51 1085.93 1456.92ZM679.35 1403.50C686.46 1400.10 689.52 1390.72 688.79 1374.56C688.27 1363.13 686.70 1359.01 681.70 1355.96C679.86 1354.83 676.70 1354.01 674.25 1354.00L670.00 1354.00 L670.00 1379.50L670.00 1405.00 L673.10 1405.00C674.80 1405.00 677.62 1404.32 679.35 1403.50ZM930.02 1403.13C932.25 1401.93 934.40 1399.52 936.00 1396.41C938.30 1391.93 938.50 1390.49 938.50 1378.03C938.50 1366.89 938.18 1363.92 936.70 1361.21C934.29 1356.79 929.48 1354.01 924.25 1354.00L920.00 1354.00 L920.00 1379.50L920.00 1405.00 L923.27 1405.00C925.06 1405.00 928.10 1404.16 930.02 1403.13ZM1272.05 1402.75C1273.89 1401.51 1276.19 1399.12 1277.17 1397.45C1279.62 1393.26 1281.24 1380.93 1280.46 1372.50C1279.21 1359.17 1275.05 1354.00 1265.55 1354.00L1261.00 1354.00 L1261.00 1379.50L1261.00 1405.00 L1264.85 1405.00C1267.19 1405.00 1270.02 1404.12 1272.05 1402.75ZM1088.13 1389.18C1093.08 1383.65 1094.47 1372.30 1091.45 1362.13C1089.59 1355.86 1085.77 1353.01 1079.25 1353.00L1075.00 1353.00 L1075.00 1373.13L1075.00 1393.25 L1080.19 1392.76C1084.38 1392.35 1085.91 1391.66 1088.13 1389.18Z" fill="currentColor" fill-rule="evenodd"/></svg>
+    <div style="display:flex;flex-direction:column;gap:16px;min-width:0">
+      <p class="tl"><b>Comunicar</b> también se aprende.</p>
+      <nav aria-label="Pie"><a href="#diplomatura">Diplomatura</a><a href="#talleres">Talleres</a><a href="#empresas">Empresas</a><a href="#sobre-mi">Sobre mí</a><a href="#portfolio">Portfolio</a><a href="#descuento">Descuento</a><a href="#contacto">Contacto</a></nav>
+    </div>
+    <small>© 2026 Ro Riberi · Comunicación y Coaching · Santa Fe, Argentina</small>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var b=document.getElementById('copy'),n=document.getElementById('num');
+  if(!b)return;
+  b.addEventListener('click',function(){
+    var t='+5493425847048';
+    function sel(){var r=document.createRange();r.selectNodeContents(n);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Número seleccionado';}
+    try{navigator.clipboard.writeText(t).then(function(){b.textContent='¡Copiado!';setTimeout(function(){b.textContent='Copiar número'},2000)},sel)}catch(e){sel()}
+  });
+})();
+
+(function(){
+  var g=document.getElementById('game'),board=document.getElementById('board');
+  if(!board)return;
+  g.style.setProperty('--pz','url(img/rompecabezas.webp)');
+  var N=3,order=[],sel=null,moves=0,done=false;
+  var C=['a','p','r','e','n','d','o','c','o','n','r','o'].join('');
+  var movesEl=document.getElementById('moves'),prize=document.getElementById('prize');
+  function solved(){for(var i=0;i<order.length;i++)if(order[i]!==i)return false;return true}
+  function shuffle(){
+    order=[];for(var i=0;i<N*N;i++)order.push(i);
+    do{for(var j=order.length-1;j>0;j--){var k=Math.floor(Math.random()*(j+1));var t=order[j];order[j]=order[k];order[k]=t}}
+    while(solved()||order.filter(function(v,i){return v===i}).length>2);
+    sel=null;moves=0;done=false;g.classList.remove('solved');prize.hidden=true;render();
+  }
+  function render(){
+    board.innerHTML='';
+    order.forEach(function(p,i){
+      var b=document.createElement('button');b.type='button';b.className='tile';
+      var x=p%N,y=Math.floor(p/N);
+      b.style.backgroundPosition=(x*50)+'% '+(y*50)+'%';
+      b.setAttribute('aria-label','Pieza '+(p+1)+', lugar '+(i+1));
+      b.setAttribute('aria-pressed',sel===i?'true':'false');
+      b.disabled=done;
+      b.addEventListener('click',function(){tap(i)});
+      board.appendChild(b);
+    });
+    movesEl.textContent=moves+(moves===1?' movimiento':' movimientos');
+  }
+  function tap(i){
+    if(done)return;
+    if(sel===null){sel=i;render();board.children[i].focus();return}
+    if(sel===i){sel=null;render();return}
+    var t=order[sel];order[sel]=order[i];order[i]=t;sel=null;moves++;
+    if(solved()){done=true;g.classList.add('solved');render();win()}else{render();board.children[i].focus()}
+  }
+  function win(){
+    var code=C.toUpperCase();
+    document.getElementById('code').textContent=code;
+    document.getElementById('usecode').href='https://wa.me/5493425847048?text='+encodeURIComponent('¡Hola Ro! Armé el rompecabezas y quiero usar mi código '+code+' de 10% de descuento.');
+    prize.hidden=false;
+    setTimeout(function(){prize.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'})},250);
+  }
+  document.getElementById('shuffle').addEventListener('click',shuffle);
+  var cb=document.getElementById('copycode');
+  cb.addEventListener('click',function(){
+    var el=document.getElementById('code');
+    function sel2(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);cb.textContent='Código seleccionado'}
+    try{navigator.clipboard.writeText(el.textContent).then(function(){cb.textContent='¡Copiado!'},sel2)}catch(e){sel2()}
+  });
+  shuffle();
+})();
+</script>
+
+</body>
+</html>
