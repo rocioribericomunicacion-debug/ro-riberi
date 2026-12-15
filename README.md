@@ -23,4 +23,4 @@ Landing lista para publicar gratis con GitHub Pages.
 4. En `index.html`, cambiar `img/compartir.jpg` del `og:image` por la dirección completa (por ejemplo `https://roriberi.com/img/compartir.jpg`) para que la vista previa aparezca bien en WhatsApp y redes.
 
 ## Datos pendientes en la página
-- Botón "Ver portfolio" (hoy queda en la misma sección hasta armar el portfolio).
+- Sección Portfolio en pausa (comentada en index.html) hasta armar el portfolio.
